@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Partner Scheduler</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Partner scheduler</h1>
+    <p class="subtitle">Enter names. If there is an odd amount, a placeholder person will be given. <br> Given n(n - 1 if odd) names, n - 1 days will be generated. <br> e.g. 2 names -> 1 day, 3 names-> 3 days, 4 names -> 3 days.</p>
+
+    <textarea id="name-input" placeholder="Enter names, one per line or comma-separated"></textarea>
+    <p id="error" class="error"></p>
+    <button id="generate-btn">Generate partners</button>
+
+    <div id="results"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
